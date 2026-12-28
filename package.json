@@ -1,0 +1,60 @@
+{
+  "name": "bb-plugin-telegram-inbox",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Forward messages, photos, files and voice notes to your Telegram bot and send them to a bb thread as one message.",
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Telegram Inbox",
+    "description": "Forward messages, photos, files and voice notes to your Telegram bot and send them to a bb thread as one message.",
+    "branding": {
+      "icon": "Inbox"
+    },
+    "server": "./server.ts",
+    "skills": [
+      "skills"
+    ]
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/node": "^22.0.0",
+    "better-sqlite3": "^12.0.0",
+    "cron-parser": "^5.12.0",
+    "hono": "^4.13.28",
+    "typescript": "^5.7.0"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --experimental-strip-types test/*.test.ts"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PvUtrix/bb-plugin-telegram-inbox.git"
+  },
+  "homepage": "https://github.com/PvUtrix/bb-plugin-telegram-inbox#readme",
+  "bugs": {
+    "url": "https://github.com/PvUtrix/bb-plugin-telegram-inbox/issues"
+  },
+  "keywords": [
+    "bb-plugin",
+    "telegram",
+    "telegram-bot",
+    "inbox",
+    "forward",
+    "attachments",
+    "voice-notes"
+  ],
+  "bbMarketplace": {
+    "category": "tasks-and-workflows",
+    "secondaryCategories": [
+      "thread-content"
+    ]
+  }
+}
