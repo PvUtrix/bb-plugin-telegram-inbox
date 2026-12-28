@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-telegram-inbox",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "Forward messages, photos, files and voice notes to your Telegram bot and send them to a bb thread as one message.",
   "engines": {
@@ -57,7 +57,7 @@
       "thread-content"
     ],
     "screenshots": [
-      "screenshots/bot-menu.png"
+      "./screenshots/bot-menu.png"
     ]
   }
 }
