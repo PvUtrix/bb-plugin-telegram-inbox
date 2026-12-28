@@ -11,7 +11,7 @@
     "name": "Telegram Inbox",
     "description": "Forward messages, photos, files and voice notes to your Telegram bot and send them to a bb thread as one message.",
     "branding": {
-      "icon": "Inbox"
+      "icon": "./assets/icon.svg"
     },
     "server": "./server.ts",
     "skills": [
