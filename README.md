@@ -4,6 +4,10 @@ Forward client messages, photos, files and voice notes to a private Telegram
 bot, pick a bb thread from buttons, and everything arrives there as **one**
 message. Input only: agent replies are not sent to Telegram.
 
+![Left: the bot asks which thread the forwarded messages are for. Right: the bundle is ready, with Send, Change thread and Discard buttons.](./screenshots/bot-menu.png)
+
+*Illustration with invented messages. The bot's text and buttons are the real ones.*
+
 ## Use
 
 1. Forward the messages to the bot. Add a comment while forwarding if you
